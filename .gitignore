@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Backup files
+*.backup
+backup/
+backup_*/
+backups/
+
+# Test directories
+USB_PIO_TEST/
+
+# Editor temporary files
+*~
+*.swp
+*.swo
+
+# Build artifacts
+*.elf
+*.hex
+*.bin
+*.o
+*.a
